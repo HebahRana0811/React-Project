@@ -1,0 +1,131 @@
+/* ====== CONTAINER ====== */
+.div {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+
+/* ====== TITLE ====== */
+.div h1 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* ====== ROW FOR INPUT + BUTTON ====== */
+.input-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* ====== INPUT FIELD ====== */
+.input-field {
+    flex: 1;
+    padding: 12px 14px;
+    border: 2px solid #dddddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.input-field:focus {
+    border-color: #4A90E2;
+    box-shadow: 0 0 5px rgba(74,144,226,0.4);
+}
+
+/* ====== ADD BUTTON ====== */
+.add-btn {
+    padding: 12px 18px;
+    background: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.3s;
+    white-space: nowrap;
+}
+
+.add-btn:hover {
+    background: #3b7ac0;
+}
+
+/* ====== TASK LIST ====== */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+/* ====== TASK ITEM ====== */
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f5f5f5;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+li:hover {
+    background: #ececec;
+}
+
+/* ====== CHECKBOX ====== */
+li input[type="checkbox"] {
+    transform: scale(1.3);
+    cursor: pointer;
+}
+
+/* ====== TASK TEXT ====== */
+li span {
+    flex: 1;
+    margin-left: 12px;
+    font-size: 16px;
+    text-align: left;
+}
+
+/* ====== DELETE BUTTON ====== */
+li button {
+    background: #ff5b5b;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+li button:hover {
+    background: #e04646;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 500px) {
+    .div {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+}
